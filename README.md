@@ -7,7 +7,7 @@ Imágenes públicas de Kernel. Las de `slack/` acompañan los avisos de deploy: 
 | Archivo | Cuándo se usa |
 |---|---|
 | `slack/normal.png` | Deploy de lunes a jueves, de 9 a 18 |
-| `slack/valiente.png` | Deploy fuera de hora, en viernes, en fin de semana o en las fiestas (24, 25 y 31 de diciembre y 1 de enero) |
+| `slack/valiente.png` | Deploy fuera de hora, en viernes, en fin de semana o en las fiestas (24, 25 y 31 de diciembre, 1 de enero y Jueves Santo) |
 | `slack/falla.png` | Deploy que falló, en cualquier momento |
 
 Hora de Uruguay. En estas fechas se usan las mismas tres, disfrazadas:
@@ -15,7 +15,9 @@ Hora de Uruguay. En estas fechas se usan las mismas tres, disfrazadas:
 | Carpeta | Fechas |
 |---|---|
 | `slack/halloween/` | 25 al 31 de octubre |
-| `slack/navidad/` | 8 de diciembre al 6 de enero |
+| `slack/navidad/` | 8 al 25 de diciembre |
+| `slack/anio-nuevo/` | 26 de diciembre al 6 de enero |
+| `slack/pascuas/` | Domingo de Ramos a Domingo de Pascua (cambia cada año) |
 
 El criterio está en `scripts/slack-notify.sh` de `platform-workflows`. Las imágenes son PNG de 256 × 256.
 
